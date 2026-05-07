@@ -1,0 +1,24 @@
+kind: HTTPScaledObject
+apiVersion: http.keda.sh/v1alpha1
+metadata:
+  name: sleepy-ravi-0da329ac4c-scaler
+  namespace: apps-dev
+spec:
+  hosts:
+    - cc1fbde45ead-in-south-01.mayson.dev
+  pathPrefixes:
+    - /us-west-2-backstractelb-890a83-coll-fdf63df97124463ebed0d59a899f39b8/ # e.g. /infallible-naveen-... sleepy-ravi-0da329ac4c/
+  scaleTargetRef:
+    name: sleepy-ravi-0da329ac4c-depl
+    kind: Deployment
+    apiVersion: apps/v1
+    service: sleepy-ravi-0da329ac4c-srv # e.g. coll-8a2a...-srv
+    port: 80
+  replicas:
+    min: 0
+    max: 10
+  scaledownPeriod: 604800 #inseconds
+  scalingMetric:
+    requestRate:
+      targetValue: 100
+      window: 1m

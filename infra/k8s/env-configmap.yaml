@@ -1,0 +1,22 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: env-configmap-coll-fdf63df97124463ebed0d59a899f39b8-deployment-3ce8f3ea-ee9b-4864-bd84-815efd3ae9e6
+  namespace: apps-dev
+data:
+    AUTH_P_EXISTING_DB: "True"
+    AUTH_P_TABLE_NAME: "users"
+    AUTH_P_TABLE_OPTION: "email"
+    AUTH_P_IDENTITY_KEY: "email"
+    AUTH_P_PASSWORD_KEY: "password"
+    AUTH_P_ENCRYPTION: "HS256"
+    AUTH_P_SECRET_KEY: "sdkghdjkfklsdakhjkjdssdkgjhkjgfldsjhgldsjhgkjhdsf"
+    AUTH_P_TOKEN_EXPIRY: "10080"
+    AUTH_P_ENABLED_METHODS: "PASS,PASS_2FA_EMAIL"
+    CFG_EMAIL_OPTION: "custom"
+    CFG_EMAIL_PROVIDER: "smtp"
+    CFG_EMAIL_SMTP_SERVER: "key_46d5628bf5a04d5e9e2aaa74ebed1542"
+    CFG_EMAIL_SMTP_PORT: "key_dd036b119c664720813c6e1360c4d8cb"
+    CFG_EMAIL_SMTP_EMAIL: "key_630cd6ae098e467fa0f6bdef7c7cd8f4"
+    CFG_EMAIL_SMTP_PASS: "key_1104018f8ab24955880be467b59bf142"
+    CFG_EMAIL_SMTP_FROM: "shivam@yopmail.com"
